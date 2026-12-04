@@ -10,3 +10,4 @@ kakomon/
 # Local tool/config
 .claude/
 build.log
+print/

@@ -6,13 +6,14 @@
 |---|---|
 | `scripts/download_ap_pm.py` | IPA過去問ページから午後問題・解答例・採点講評PDFを一括ダウンロード |
 | `scripts/build_subjects.py` | PDF→科目別Markdown（問題冊子はWindows標準OCR＋ページ画像、解答例・講評はテキスト抽出） |
-| `data/pdf/` | ダウンロードしたPDF（33回×3種＝99ファイル） |
-| `data/syllabus/` | APシラバス Ver.7.2（現行）・Ver.7.0、試験要綱 Ver.5.6 の原本とテキスト |
-| `kakomon/01_security.md` 〜 `07_pm.md` | 7科目の過去問集（出題趣旨・問題OCR・ページ画像・解答例・採点講評） |
+| `data/pdf/` | ダウンロードしたPDF（33回×3種＝99ファイル）。リポジトリには含めない |
+| `data/syllabus/` | APシラバス Ver.7.2（現行）・Ver.7.0、試験要綱 Ver.5.6 の原本とテキスト。リポジトリには含めない |
+| `kakomon/01_security.md` 〜 `07_pm.md` | 7科目の過去問集（出題趣旨・問題OCR・ページ画像・解答例・採点講評）。リポジトリには含めない（スクリプトで生成） |
 | `kakomon/08_strategy.md`，`09_service.md`，`10_audit.md` | 文系セット（経営戦略・サービスマネジメント・システム監査）の過去問集 |
 | `kakomon/img/` | 問題ページ画像（`<科目番号>-<連番>_<試験>_q<問>_p<頁>.jpg`、1,704枚） |
 | `manual/` | 科目別「完全攻略マニュアル」（10科目）と `00_文系セット総括.md` |
-| `mock/` | Step 3：予想模試6回分の設計図、Step 4：予想問題 |
+| `mock/` | 予想模試7回分の設計図（`00_予想模試_出題設計図.md`）と予想問題（各回 問1〜4・問5〜7） |
+| `scripts/build_print.py` | 予想模試を印刷用のHTML・PDF（A4／B5、問題冊子と解答・解説を分冊）にする。出力先 `print/` |
 
 ## 再実行
 
